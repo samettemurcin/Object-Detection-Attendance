@@ -20,7 +20,7 @@ Python · YOLOv8 · PyTorch · OpenCV · Gradio
 
 ## Team
 Zhengxin Chen · Yi Liu · Samet Temurcin · Greta Wang
-Northeastern University — IE 7615: Deep Learning for AI
+Northeastern University — Deep Learning for AI
 EOF
 
 git add README.md
