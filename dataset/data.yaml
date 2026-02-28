@@ -1,0 +1,5 @@
+path: /Users/samettemurcin/DiscriminativeProject_Milestone2/dataset
+train: images/train
+val: images/test
+nc: 5
+names: ['object_0', 'object_1', 'object_2', 'object_3', 'object_4']
