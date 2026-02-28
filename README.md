@@ -1,7 +1,6 @@
-cat > README.md << 'EOF'
 # Object Detection Attendance System
 
-Privacy-focused attendance system that identifies students by their personal objects — no facial recognition.
+Privacy focused attendance system that identifies students by their personal objects  no facial recognition.
 
 ## Results
 - mAP@0.5: 95.2%
@@ -21,9 +20,3 @@ Python · YOLOv8 · PyTorch · OpenCV · Gradio
 ## Team
 Zhengxin Chen · Yi Liu · Samet Temurcin · Greta Wang
 Northeastern University — Deep Learning for AI
-
-EOF
-
-git add README.md
-git commit -m "add README"
-git push
